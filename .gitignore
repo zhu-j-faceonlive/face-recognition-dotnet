@@ -1,0 +1,19 @@
+# .NET build output
+bin/
+obj/
+out/
+publish/
+
+# Environment / secrets
+.env
+
+# Native SDK artifacts (licensed — never commit)
+*.dll
+*.so
+*.dylib
+libfaceonlive*
+
+# IDE / tooling
+.vs/
+.vscode/
+*.user
