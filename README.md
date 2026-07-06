@@ -1,5 +1,7 @@
 # Face Recognition API (.NET 8 / ASP.NET Core)
 
+[![CI](https://github.com/zhu-j-faceonlive/face-recognition-dotnet/actions/workflows/ci.yml/badge.svg)](https://github.com/zhu-j-faceonlive/face-recognition-dotnet/actions/workflows/ci.yml)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4.svg)](https://dotnet.microsoft.com/)
 [![C#](https://img.shields.io/badge/C%23-12-239120.svg)](https://learn.microsoft.com/dotnet/csharp/)
